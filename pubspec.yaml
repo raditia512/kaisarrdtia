@@ -1,0 +1,19 @@
+name: sisa
+description: Pencatat keuangan pribadi yang menjawab satu hal, berapa yang masih boleh dipakai hari ini.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
